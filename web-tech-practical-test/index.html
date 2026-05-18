@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical Test — Scholarship Application Form</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <!--
+    ============================================================
+    SUZA Web Technologies — Practical Test
+    Student Name      : [NURUDINI HAMISI OMARY]
+    Registration No.  : [24BIT037]
+    Question Number   : Q[54]
+    Question Title    : [Scholarship application form]
+
+    YOUR TASK (paste from QUESTIONS.docx):
+    [PASTE THE FULL TASK DESCRIPTION FROM THE QUESTIONS DOCUMENT]
+
+    REQUIREMENTS FOR EVERY QUESTION:
+    1. Use semantic HTML5 (header, main, footer, section, article where appropriate).
+    2. Style everything in styles.css — NO inline styles, NO <style> tag.
+    3. Use Flexbox or CSS Grid for layout (whichever fits your component).
+    4. Include AT LEAST 2 images (use /assets/images/ or your own).
+    5. Include AT LEAST 2 working links (internal or external).
+    6. Add hover effects on interactive elements (links, buttons).
+    7. The page must look reasonable on mobile (add one media query).
+    8. No JavaScript required (HTML + CSS only).
+    ============================================================
+  -->
+
+  <header class="page-header">
+
+    <img src="assets/images/logo.svg" alt="SUZA logo" class="logo" width="56" height="56">
+
+    <div>
+      <h1>Scholarship Application Form</h1>
+
+      <p class="subtitle">
+        State University of Zanzibar · SCCMS
+      </p>
+    </div>
+
+  </header>
+
+  <main>
+
+    <header>
+
+      <nav>
+        <a href="#">Home</a>
+        <a href="https://www.google.com">More Information</a>
+      </nav>
+
+    </header>
+
+    <section class="image-section">
+
+      <article>
+        <img src="student-image1.jpg" alt="student image">
+      </article>
+
+      <article>
+        <img src="student-image2.jpg" alt="student image">
+      </article>
+
+    </section>
+
+    <section class="form-section">
+
+      <form>
+
+        <fieldset>
+
+          <legend>Personal Information</legend>
+
+          <label>Full Name</label>
+          <input type="text" placeholder="Enter full name">
+
+          <label>Email Address</label>
+          <input type="email" placeholder="Enter email">
+
+          <label>Phone Number</label>
+          <input type="text" placeholder="Enter phone number">
+
+          <label>Date of Birth</label>
+          <input type="date">
+
+          <div class="gender">
+
+            <label>Gender</label>
+
+            <input type="radio" name="g"> Male
+            <input type="radio" name="g"> Female
+
+          </div>
+
+        </fieldset>
+
+        <fieldset>
+
+          <legend>Academic Information</legend>
+
+          <label>University Name</label>
+          <input type="text" placeholder="Enter university name">
+
+          <label>Course</label>
+          <input type="text" placeholder="Enter course">
+
+          <label>Education Level</label>
+
+          <select>
+            <option>Certificate</option>
+            <option>Diploma</option>
+            <option>Degree</option>
+            <option>Masters</option>
+          </select>
+
+          <label>GPA</label>
+          <input type="text" placeholder="Enter GPA">
+
+        </fieldset>
+
+        <fieldset>
+
+          <legend>Additional Information</legend>
+
+          <label>Why do you need this scholarship?</label>
+
+          <textarea rows="8" cols="60"></textarea>
+
+        </fieldset>
+
+        <button type="submit">Submit</button>
+
+        <button type="reset">Reset</button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <footer class="page-footer">
+
+    <p>
+      Submitted by:
+      <strong>NURUDINI HAMISI OMARY</strong> ·
+      Reg No:
+      <strong>24BIT037</strong> ·
+      Question:
+      <strong>Q54</strong>
+    </p>
+
+    <p>
+      <small>
+        © 2026 SUZA · Web Technologies (BCS / BITAM) ·
+        <a href="https://www.suza.ac.tz" target="_blank">
+          suza.ac.tz
+        </a>
+      </small>
+    </p>
+
+  </footer>
+
+</body>
+</html>
